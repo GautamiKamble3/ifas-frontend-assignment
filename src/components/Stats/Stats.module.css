@@ -1,0 +1,28 @@
+.stats {
+  background: linear-gradient(135deg, #1f3cff, #4a6cff);
+  padding: 60px 40px;
+  color: white;
+}
+
+.container {
+  display: flex;
+  justify-content: space-around;
+  text-align: center;
+}
+
+.statBox h3 {
+  font-size: 36px;
+  margin-bottom: 8px;
+}
+
+.statBox p {
+  font-size: 16px;
+  opacity: 0.9;
+}
+
+@media (max-width: 768px) {
+  .container {
+    flex-direction: column;
+    gap: 24px;
+  }
+}
